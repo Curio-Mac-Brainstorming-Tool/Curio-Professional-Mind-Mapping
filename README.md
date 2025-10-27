@@ -5,7 +5,7 @@
 </div>  
 
 <div align="center">  
-<a href="https://ummrabiaenza8751.github.io/.github/curio">  
+<a href="https://dawnanao5708.github.io/.github/curio">  
 <img src="https://img.shields.io/badge/Get_Curio-darkgreen?style=for-the-badge&logo=apple" alt="Get Curio">  
 </a>  
 </div>  
